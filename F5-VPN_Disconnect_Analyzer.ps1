@@ -21,7 +21,7 @@ Analyzes F5 BIG-IP Edge Client VPN disconnects using Windows and F5 client logs.
 
 USAGE
 
-  .\BigIPEventCheck.ps1 [-Date MMDDYY] [-Start HMM|HHMM] [-End HMM|HHMM] [-VerboseOutput] [-Help]
+  F5-VPN_Disconnect_Analyzer.ps1 [-Date MMDDYY] [-Start HMM|HHMM] [-End HMM|HHMM] [-VerboseOutput] [-Help]
 
 PARAMETERS
 
@@ -59,11 +59,11 @@ OUTPUT
 
 EXAMPLES
 
-  .\BigIPEventCheck.ps1 -Date 112026 -Start 925 -End 1530
+  F5-VPN_Disconnect_Analyzer.ps1 -Date 112026 -Start 925 -End 1530
 
-  .\BigIPEventCheck.ps1 -Date 112026 -Start 925 -End 1530 -VerboseOutput
+  F5-VPN_Disconnect_Analyzer.ps1 -Date 112026 -Start 925 -End 1530 -VerboseOutput
 
-  .\BigIPEventCheck.ps1
+  F5-VPN_Disconnect_Analyzer.ps1
 
     Runs interactively and prompts for Date, Start, and End.
 "@ | Write-Host
